@@ -1,6 +1,8 @@
 # AI 游戏收录
 
-收录 AI 参与制作的网页版和单机版游戏，按玩法分组，方便找想玩的类型。当前共有 **56 个游戏条目**：13 个 HTML 游戏保存在本仓库，可以在线玩或下载；43 个外部条目提供原作者的试玩或获取地址。
+收录 AI 参与制作的网页版和单机版游戏，按玩法分组。当前共有 **64 个游戏条目**，其中 13 个 HTML 游戏保存在本仓库，可以在线玩或下载，另有 51 个外部条目提供原作者的试玩或获取地址。
+
+**2026-12-14 更新**　新增 [广告里的游戏](https://shyboy.github.io/ai-made-games/#ad-games) 专区，收录 8 款 Arcade Whale 作品。想一直玩倍数门，推荐从《Crowd Blaster》开始。电脑上试玩时，第一关结束点一次就进了第二关，没要求先升级。
 
 **2026-11-11 更新**：新增 12 款，新增条目均于当日核验可访问。本轮核心是 Claude Opus 5.5 的四款作品（Simon Willison，2026-10-28 称十月为氛围编程做游戏的拐点：一句“Make it a LOT more fun”真的能让游戏变好玩），以及 10 月中旬后走红的 PokéBonk（上线不久玩家破百万）、V2EX 10 月底至 11 月初的中文新作（LLM 塔防、大航海群像志、AI 代打 SLG、GLM-5.3 刹车小游戏）和两款联机新作。
 
@@ -54,6 +56,21 @@
 ## 外部游戏
 
 这些作品保留在原作者处，本仓库只收录入口和出处。AI 参与制作的信息依据创作者的公开说明；少数作品需要下载后在本地运行。
+
+### 广告里的游戏
+
+这 8 款由 [Arcade Whale](https://arcadewhale.com/zh/collections/games-from-ads/) 开发，官方均标注「AI 辅助美术」。点击游戏名可打开原站中文介绍页，部分游戏内的提示为英文。中文副标题为本站按玩法所加。
+
+| 游戏 | 玩法 | 上手提示 |
+| --- | --- | --- |
+| [Crowd Blaster · 小人翻倍攻城](https://arcadewhale.com/zh/games/crowd-blaster/) | 3D · 倍数门 | 左右拖动，让蓝色小人接连穿过 ×3 和 ×5 两道门。 |
+| [Gatefire · 大桥闯关](https://arcadewhale.com/zh/games/gatefire/) | 3D · 跑酷 | 小队自己往前跑。左右滑动选数字门，避开标红的车道。 |
+| [Pin Mine · 矿井淘金](https://arcadewhale.com/zh/games/pin-mine/) | 2D · 拔针解谜 | 点一下拔一根销钉。先让水浇灭岩浆，再把金子送进矿车。 |
+| [Zombie Bridge · 桥头防守](https://arcadewhale.com/zh/games/zombie-bridge/) | 守桥 · 换道 | 拖动小队换道，等怪群挤上标记的桥段再点按引爆。 |
+| [Horde Breaker · 破冰救援](https://arcadewhale.com/zh/games/horde-breaker/) | 救援 · 换道 | 左边是冰封的机甲，右边是逼近的怪群。左右滑动，决定先顾哪一边。 |
+| [Pumpkin Patrol · 南瓜灯守糖果](https://arcadewhale.com/zh/games/pumpkin-patrol/) | 3D · 合成塔防 | 把同种同级的南瓜灯拖到一起，守住路尽头的糖果锅。 |
+| [Castle Barrage · 移动城堡对决](https://arcadewhale.com/zh/games/castle-barrage/) | 2D · 回合对战 | 向后拖动，松手发射。试试让炮弹穿过峡谷里的倍数门。 |
+| [Meat Camp · 雪地营地](https://arcadewhale.com/zh/games/meat-camp/) | 3D · 营地经营 | 把肉排背回营地，放到烹饪台上。拐弯太急，肉排会撒一地。 |
 
 ### 策略、塔防与经营
 
@@ -130,7 +147,7 @@
 - **语言与时长**：《100 Games》《LittleJS Arcade》《EPOCH》和 Spy Hunter 为英文界面；《Clauding》界面英文、帮助含中文，《Clawd Arcade》为中英双语，《hollowlullaby》为中文作品集。《归零协议》单局约二三十分钟。新增的 Battle Drones、Emberwick、Tree Appreciator、Quarter Sun Cove、Eyrie、Fly 均为英文界面；2026-11-16 新增的 4 款亦为英文界面；《PumpkinLab》为英 / 荷双语；《PokéBonk》含简体中文。
 - **版本与同人**：《晴湾防线无尽版》《棱镜交火》《象棋》与《晴湾防线》同属 iiduce 的游戏站，无尽版难度更高。《穿越火线》《QQ 飞车》《黑神话：悟空》《天际5》《Spy Hunter》《PokéBonk》相关条目为非官方同人或致敬作品，与原游戏厂商无关。
 
-以上外部链接中，新增 12 条于 2026-11-11 检查可访问；Saltline 与《借风计划 · 桌面飞机大战》于 2026-11-15 新增并当日核验可访问；其余旧条目上次检查为 2026-09-28，本次未逐条复核。游戏内容及后续可用性以原作者网站为准。
+2026-12-14 已核对 8 款新增游戏的页面和内嵌游戏入口，其中《Crowd Blaster》在电脑浏览器中试玩至第二关。其他 43 个外部条目本次未逐条复核。游戏内容及后续可用性以原作者网站为准。
 
 ## 署名与使用
 
