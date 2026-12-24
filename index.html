@@ -15,6 +15,8 @@
     .eyebrow { margin: 0 0 18px; color: #fac685; font-size: .88rem; letter-spacing: .18em; }
     h1 { margin: 0; font-size: clamp(2.4rem, 7vw, 4.8rem); letter-spacing: -.04em; line-height: 1.1; }
     .intro { max-width: 650px; margin: 22px 0 0; color: #c7cad6; font-size: 1.05rem; line-height: 1.8; }
+    nav { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 24px; color: #ffcc92; text-underline-offset: 5px; }
+    section { scroll-margin-top: 24px; }
     main { padding: 42px 0 76px; }
     section + section { margin-top: 62px; }
     .section-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 22px; }
@@ -37,11 +39,26 @@
 </head>
 <body>
   <header><div class="wrap">
-    <p class="eyebrow">杨老师玩AI · 游戏收藏夹</p>
+    <p class="eyebrow">杨老师玩AI · 游戏收藏夹 · 共 68 个条目</p>
     <h1>AI 游戏收录</h1>
     <p class="intro">从一个 HTML 文件，到完整的 3D 游戏。这里收录 AI 参与制作、打开就能玩的作品，并保留作者和原始出处。</p>
+    <nav aria-label="游戏分区"><a href="#ad-games">广告里的游戏 · 8</a><a href="#local-title">仓库内游戏 · 13</a><a href="#external-title">其他外部游戏 · 47</a></nav>
   </div></header>
   <main class="wrap">
+    <section id="ad-games" aria-labelledby="ad-title">
+      <div class="section-head"><h2 id="ad-title">广告里的游戏</h2><p>8 款 · <a href="https://arcadewhale.com/zh/collections/games-from-ads/">Arcade Whale 原创</a> · AI 辅助美术</p></div>
+      <p class="note">想一直玩广告里那段左右滑动的闯关？先试《小人翻倍攻城》。电脑上试玩时，第一关结束点一次就能进第二关，不用先升级。</p>
+      <div class="grid">
+        <article><p class="tag">3D · 倍数门</p><h3>小人翻倍攻城</h3><p class="byline">Crowd Blaster · 左右拖动，让蓝色小人接连穿过 ×3 和 ×5 两道门。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/crowd-blaster/" aria-label="开始游戏 · 小人翻倍攻城">开始游戏</a></div></article>
+        <article><p class="tag">3D · 跑酷</p><h3>大桥闯关</h3><p class="byline">Gatefire · 小队自己往前跑。左右滑动选数字门，避开标红的车道。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/gatefire/" aria-label="开始游戏 · 大桥闯关">开始游戏</a></div></article>
+        <article><p class="tag">2D · 拔针解谜</p><h3>矿井淘金</h3><p class="byline">Pin Mine · 点一下拔一根销钉。先让水浇灭岩浆，再把金子送进矿车。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/pin-mine/" aria-label="开始游戏 · 矿井淘金">开始游戏</a></div></article>
+        <article><p class="tag">守桥 · 换道</p><h3>桥头防守</h3><p class="byline">Zombie Bridge · 拖动小队换道，等怪群挤上标记的桥段再点按引爆。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/zombie-bridge/" aria-label="开始游戏 · 桥头防守">开始游戏</a></div></article>
+        <article><p class="tag">救援 · 换道</p><h3>破冰救援</h3><p class="byline">Horde Breaker · 左边是冰封的机甲，右边是逼近的怪群。左右滑动，决定先顾哪一边。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/horde-breaker/" aria-label="开始游戏 · 破冰救援">开始游戏</a></div></article>
+        <article><p class="tag">3D · 合成塔防</p><h3>南瓜灯守糖果</h3><p class="byline">Pumpkin Patrol · 把同种同级的南瓜灯拖到一起，守住路尽头的糖果锅。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/pumpkin-patrol/" aria-label="开始游戏 · 南瓜灯守糖果">开始游戏</a></div></article>
+        <article><p class="tag">2D · 回合对战</p><h3>移动城堡对决</h3><p class="byline">Castle Barrage · 向后拖动，松手发射。试试让炮弹穿过峡谷里的倍数门。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/castle-barrage/" aria-label="开始游戏 · 移动城堡对决">开始游戏</a></div></article>
+        <article><p class="tag">3D · 营地经营</p><h3>雪地营地</h3><p class="byline">Meat Camp · 把肉排背回营地，放到烹饪台上。拐弯太急，肉排会撒一地。</p><div class="actions"><a href="https://arcadewhale.com/zh/games/meat-camp/" aria-label="开始游戏 · 雪地营地">开始游戏</a></div></article>
+      </div>
+    </section>
     <section aria-labelledby="local-title">
       <div class="section-head"><h2 id="local-title">仓库内游戏</h2><p>13 款 · 网页直接游玩，也可下载 HTML</p></div>
       <div class="grid">
@@ -61,7 +78,7 @@
       </div>
     </section>
     <section aria-labelledby="external-title">
-      <div class="section-head"><h2 id="external-title">外部游戏</h2><p>47 款 · 前往原作者网站试玩或获取</p></div>
+      <div class="section-head"><h2 id="external-title">其他外部游戏</h2><p>47 款 · 前往原作者网站试玩或获取</p></div>
       <div class="grid">
         <article><p class="tag">3D 骑行</p><h3>鹈鹕骑自行车</h3><p class="byline">发布者：riba2534</p><div class="actions"><a href="https://claude-opus-5-5.riba2534.cn/">开始游戏</a><a href="https://github.com/riba2534/claude-opus-5-5-demo">原仓库</a></div></article>
         <article><p class="tag">3D 枪战 · 同人</p><h3>穿越火线·运输船</h3><p class="byline">发布者：riba2534</p><div class="actions"><a href="https://claude-opus-5-5-cf-transport-ship.pages.dev/">开始游戏</a><a href="https://github.com/riba2534/claude-opus-5-5-demo">原仓库</a></div></article>
@@ -89,30 +106,30 @@
         <article><p class="tag">像素合集 · 中英</p><h3>Clawd Arcade · 螃蟹街机</h3><p class="byline">作者：kirenath · 中英双语的像素街机合集。</p><div class="actions"><a href="https://kirenath.github.io/clawd-arcade/">开始游戏</a><a href="https://github.com/kirenath/clawd-arcade">原仓库</a></div></article>
         <article><p class="tag">WASM 合集 · 中文</p><h3>hollowlullaby 小游戏合集</h3><p class="byline">作者：maweis · 中文 vibe-coding 的 WASM 小游戏作品集。</p><div class="actions"><a href="https://maweis.com/rust_bevy_lua_game/">开始游戏</a><a href="https://github.com/maweis1981/rust_bevy_lua_game">原仓库</a></div></article>
 
-        <article><p class="tag">新收录 · 3D 即时战略 · 英文</p><h3>Battle Drones</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的 3D 即时战略，2–4 人联机、AI 对战，Apache 2.0。</p><div class="actions"><a href="https://simonw.github.io/battledrones/">开始游戏</a><a href="https://github.com/simonw/battledrones">原仓库</a></div></article>
-        <article><p class="tag">新收录 · 奇幻 RPG · 英文</p><h3>Emberwick</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的奇幻村庄 RPG，约 15 分钟剧情，含关卡编辑器。</p><div class="actions"><a href="https://simonw.github.io/emberwick/v11/emberwick.html">开始游戏</a><a href="https://simonw.substack.com/p/the-october-inflection-point-for">作者文章</a></div></article>
-        <article><p class="tag">新收录 · 3D 找茬 · 英文</p><h3>Tree Appreciator · 赏树</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 一次成型，两棵同源树找三处不同。</p><div class="actions"><a href="https://tools.simonwillison.net/tree-appreciator">开始游戏</a><a href="https://simonw.substack.com/p/the-october-inflection-point-for">作者文章</a></div></article>
-        <article><p class="tag">新收录 · 农场经营 · 英文</p><h3>Quarter Sun Cove · 南瓜农场</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的南瓜农场经营模拟。</p><div class="actions"><a href="https://simonw.github.io/pumpkin-farmer/">开始游戏</a><a href="https://github.com/simonw/pumpkin-farmer">原仓库</a></div></article>
-        <article><p class="tag">新收录 · 3D 割草 · 同人</p><h3>PokéBonk</h3><p class="byline">作者：Charcher · 宝可梦 + 3D 割草生存同人，AI 做美术与音乐，上线不久玩家破百万，含简体中文。</p><div class="actions"><a href="https://pokebonk.top">开始游戏</a><a href="https://www.v2ex.com/t/1251268">作者发布帖</a></div></article>
-        <article><p class="tag">新收录 · 塔防 · 下载为主</p><h3>LLM 塔防</h3><p class="byline">作者：ninvfeng · 招 Claude、GPT、DeepSeek、Qwen 当炮塔守可用性；Web 版加载较慢，以下载客户端为主。</p><div class="actions"><a href="https://llmtd.ninvfeng.com">官网及下载</a><a href="https://www.v2ex.com/t/1252432">作者发布帖</a></div></article>
-        <article><p class="tag">新收录 · 挂机经营</p><h3>大航海群像志</h3><p class="byline">作者：T800ai · 挂机网页游戏，大航海时代 4 骨架，可委托 AI 自动经营，模拟三天半结算排行。</p><div class="actions"><a href="https://dhh.funnyai.wiki">开始游戏</a><a href="https://www.v2ex.com/t/1252024">作者发布帖</a></div></article>
-        <article><p class="tag">新收录 · 策略 SLG · 需登录</p><h3>AI 替我打的策略 SLG</h3><p class="byline">作者：xltc20 · 把操作复制给 Claude / ChatGPT 代打建城练兵，MIT 开源。</p><div class="actions"><a href="https://slg.yuntianyou.cc">开始游戏</a><a href="https://www.v2ex.com/t/1255182">作者发布帖</a></div></article>
-        <article><p class="tag">新收录 · 反应小游戏</p><h3>刹车小游戏</h3><p class="byline">作者：ha0719 · 智谱 GLM-5.3 一把成型，手机游玩更佳。</p><div class="actions"><a href="https://t.baozangapp.com/brake-test/">开始游戏</a><a href="https://www.v2ex.com/t/1247818">作者发布帖</a></div></article>
-        <article><p class="tag">新收录 · 万圣节闯关 · 英 / 荷</p><h3>PumpkinLab · 南瓜实验室</h3><p class="byline">作者：roytomeij · 11 岁孩子口述 + Claude Code 做的万圣节打南瓜。</p><div class="actions"><a href="https://pumpkinlab.tomeij.net/">开始游戏</a><a href="https://github.com/roytomeij/pumpkinlab">原仓库</a></div></article>
-        <article><p class="tag">新收录 · 联机 Roguelike · 英文</p><h3>Eyrie</h3><p class="byline">Claude Code 做的联机合作 Roguelike，抓精灵守神社抗波次。</p><div class="actions"><a href="https://playeyrie.com">开始游戏</a><a href="https://vibecodedapps.dev/games/">收录来源</a></div></article>
-        <article><p class="tag">新收录 · 多人飞行 · 英文</p><h3>Fly</h3><p class="byline">100% AI 制作的多人在线飞行模拟，可空战。</p><div class="actions"><a href="https://fly.pieter.com">开始游戏</a><a href="https://vibecodedapps.dev/games/">收录来源</a></div></article>
-        <article><p class="tag">新收录 · 3D 第一人称射击 · 英文</p><h3>Saltline</h3><p class="byline">作者：Felix Rieseberg · Claude Fable 5.2 一次生成的 3D 第一人称射击，雨夜港口切断三处中继后登船撤离。</p><div class="actions"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">开始游戏</a><a href="https://www.talkesport.com/editorials/claude-fable-5-2-games-ai-game-development/">相关报道</a></div></article>
-        <article><p class="tag">新收录 · 横版格斗 · 4 人同玩 · 英文</p><h3>Aiden's Revenge</h3><p class="byline">作者：Lex Toumbourou · Claude Code + Fable 5.2 做的横版格斗，12 关、18 角色，侄子手绘稿改编。</p><div class="actions"><a href="https://aidens-revenge.pages.dev/">开始游戏</a><a href="https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game">作者文章</a></div></article>
-        <article><p class="tag">新收录 · 3D 卡丁竞速 · 英文</p><h3>Turbo Tails</h3><p class="byline">作者：Peter Yang · Claude Fable 5.2 做的 3D 卡丁竞速，6 车手、漂移与道具，3 条赛道大奖赛。</p><div class="actions"><a href="https://turbo-tails.vercel.app/">开始游戏</a><a href="https://www.ai-primer.com/creative/stories/fable-kart-racer">相关报道</a></div></article>
-        <article><p class="tag">新收录 · 第三人称地牢闯关 · 英文</p><h3>Agent of Somebody</h3><p class="byline">作者：Vlad Cealicu · Claude Fable 5.2 做的第三人称地牢闯关，伦敦/巴黎/纽约三关打 Boss。</p><div class="actions"><a href="https://www.anchorterminal.com/games/agent-of-somebody/">开始游戏</a><a href="https://www.anchorterminal.com/blog/how-we-built-agent-of-somebody">作者文章</a></div></article>
-        <article><p class="tag">新收录 · 3D 世界漫游 · 英文</p><h3>Portals</h3><p class="byline">作者：Ethan Mollick · Claude Fable 5.2 做的 450+ 程序化 3D 世界漫游，无目标无胜负的体验型作品。</p><div class="actions"><a href="https://portals-endless-worlds.netlify.app/">开始游戏</a><a href="https://explainx.ai/blog/top-20-things-built-with-claude-fable-5-2-matt-shumer-anthropic-mollick-2026">相关报道</a></div></article>
-        <article><p class="tag">新收录 · 双屏视错觉射击 · 手机遥控</p><h3>借风计划 · 桌面飞机大战</h3><p class="byline">作者：杨老师玩AI · 把真小车或纸飞机摆在屏幕停机坪上穿云射击，支持手机扫码座舱、体感飞行杆与吹气清屏，MIT 开源。</p><div class="actions"><a href="https://shyboy.github.io/tabletop-sky-striker/">开始游戏</a><a href="https://github.com/shyboy/tabletop-sky-striker">原仓库</a></div></article>
-        <article><p class="tag">新收录 · 3D 战舰拼装 · 英文</p><h3>Warship Workshop</h3><p class="byline">作者：Ant Games · Claude Code + Three.js WebGL2 做的 3D 战舰拼装与海战策略，含 289 零件与 30 种船体，支持 Web 与 Android。</p><div class="actions"><a href="https://antgames.ai/play/warship-workshop/">开始游戏</a><a href="https://youtu.be/tVZazpR6cUA">预告片</a></div></article>
-        <article><p class="tag">新收录 · 3D 桥梁物理 · 英文</p><h3>Bridge Stress Test</h3><p class="byline">作者：Ant Games · Claude Code 做的 3D 铁路桥梁结构物理与列车承重益智游戏，含 55 关、关卡编辑器与每日关卡。</p><div class="actions"><a href="https://antgames.ai/play/bridge-stress-test/">开始游戏</a><a href="https://youtu.be/zS5S8DIAf80">预告片</a></div></article>
-        <article><p class="tag">新收录 · 3D 竞技场割草 · 英文</p><h3>Scarecrow Smasher</h3><p class="byline">作者：Ant Games · Claude Code 做的 3D 铁球竞技场动作与割草生存游戏。</p><div class="actions"><a href="https://antgames.ai/play/scarecrow-smasher/">开始游戏</a><a href="https://youtu.be/PKz33HRhq2Q">预告片</a></div></article>
-        <article><p class="tag">新收录 · 太空动作 · Web / Android · 英文</p><h3>Star Against the Dark</h3><p class="byline">作者：Ant Games · Claude Code 做的太空动作游戏，支持浏览器试玩与 Google Play。</p><div class="actions"><a href="https://antgames.ai/play/star-against-the-dark/">开始游戏</a><a href="https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark">Google Play</a><a href="https://youtu.be/MaLIMEL_olI">预告片</a></div></article>
+        <article><p class="tag">3D 即时战略 · 英文</p><h3>Battle Drones</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的 3D 即时战略，2–4 人联机、AI 对战，Apache 2.0。</p><div class="actions"><a href="https://simonw.github.io/battledrones/">开始游戏</a><a href="https://github.com/simonw/battledrones">原仓库</a></div></article>
+        <article><p class="tag">奇幻 RPG · 英文</p><h3>Emberwick</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的奇幻村庄 RPG，约 15 分钟剧情，含关卡编辑器。</p><div class="actions"><a href="https://simonw.github.io/emberwick/v11/emberwick.html">开始游戏</a><a href="https://simonw.substack.com/p/the-october-inflection-point-for">作者文章</a></div></article>
+        <article><p class="tag">3D 找茬 · 英文</p><h3>Tree Appreciator · 赏树</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 一次成型，两棵同源树找三处不同。</p><div class="actions"><a href="https://tools.simonwillison.net/tree-appreciator">开始游戏</a><a href="https://simonw.substack.com/p/the-october-inflection-point-for">作者文章</a></div></article>
+        <article><p class="tag">农场经营 · 英文</p><h3>Quarter Sun Cove · 南瓜农场</h3><p class="byline">作者：Simon Willison · Claude Opus 5.5 做的南瓜农场经营模拟。</p><div class="actions"><a href="https://simonw.github.io/pumpkin-farmer/">开始游戏</a><a href="https://github.com/simonw/pumpkin-farmer">原仓库</a></div></article>
+        <article><p class="tag">3D 割草 · 同人</p><h3>PokéBonk</h3><p class="byline">作者：Charcher · 宝可梦 + 3D 割草生存同人，AI 做美术与音乐，上线不久玩家破百万，含简体中文。</p><div class="actions"><a href="https://pokebonk.top">开始游戏</a><a href="https://www.v2ex.com/t/1251268">作者发布帖</a></div></article>
+        <article><p class="tag">塔防 · 下载为主</p><h3>LLM 塔防</h3><p class="byline">作者：ninvfeng · 招 Claude、GPT、DeepSeek、Qwen 当炮塔守可用性；Web 版加载较慢，以下载客户端为主。</p><div class="actions"><a href="https://llmtd.ninvfeng.com">官网及下载</a><a href="https://www.v2ex.com/t/1252432">作者发布帖</a></div></article>
+        <article><p class="tag">挂机经营</p><h3>大航海群像志</h3><p class="byline">作者：T800ai · 挂机网页游戏，大航海时代 4 骨架，可委托 AI 自动经营，模拟三天半结算排行。</p><div class="actions"><a href="https://dhh.funnyai.wiki">开始游戏</a><a href="https://www.v2ex.com/t/1252024">作者发布帖</a></div></article>
+        <article><p class="tag">策略 SLG · 需登录</p><h3>AI 替我打的策略 SLG</h3><p class="byline">作者：xltc20 · 把操作复制给 Claude / ChatGPT 代打建城练兵，MIT 开源。</p><div class="actions"><a href="https://slg.yuntianyou.cc">开始游戏</a><a href="https://www.v2ex.com/t/1255182">作者发布帖</a></div></article>
+        <article><p class="tag">反应小游戏</p><h3>刹车小游戏</h3><p class="byline">作者：ha0719 · 智谱 GLM-5.3 一把成型，手机游玩更佳。</p><div class="actions"><a href="https://t.baozangapp.com/brake-test/">开始游戏</a><a href="https://www.v2ex.com/t/1247818">作者发布帖</a></div></article>
+        <article><p class="tag">万圣节闯关 · 英 / 荷</p><h3>PumpkinLab · 南瓜实验室</h3><p class="byline">作者：roytomeij · 11 岁孩子口述 + Claude Code 做的万圣节打南瓜。</p><div class="actions"><a href="https://pumpkinlab.tomeij.net/">开始游戏</a><a href="https://github.com/roytomeij/pumpkinlab">原仓库</a></div></article>
+        <article><p class="tag">联机 Roguelike · 英文</p><h3>Eyrie</h3><p class="byline">Claude Code 做的联机合作 Roguelike，抓精灵守神社抗波次。</p><div class="actions"><a href="https://playeyrie.com">开始游戏</a><a href="https://vibecodedapps.dev/games/">收录来源</a></div></article>
+        <article><p class="tag">多人飞行 · 英文</p><h3>Fly</h3><p class="byline">100% AI 制作的多人在线飞行模拟，可空战。</p><div class="actions"><a href="https://fly.pieter.com">开始游戏</a><a href="https://vibecodedapps.dev/games/">收录来源</a></div></article>
+        <article><p class="tag">3D 第一人称射击 · 英文</p><h3>Saltline</h3><p class="byline">作者：Felix Rieseberg · Claude Fable 5.2 一次生成的 3D 第一人称射击，雨夜港口切断三处中继后登船撤离。</p><div class="actions"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">开始游戏</a><a href="https://www.talkesport.com/editorials/claude-fable-5-2-games-ai-game-development/">相关报道</a></div></article>
+        <article><p class="tag">横版格斗 · 4 人同玩 · 英文</p><h3>Aiden's Revenge</h3><p class="byline">作者：Lex Toumbourou · Claude Code + Fable 5.2 做的横版格斗，12 关、18 角色，侄子手绘稿改编。</p><div class="actions"><a href="https://aidens-revenge.pages.dev/">开始游戏</a><a href="https://notesbylex.com/fable-5-2-one-shotted-my-nephews-dream-game">作者文章</a></div></article>
+        <article><p class="tag">3D 卡丁竞速 · 英文</p><h3>Turbo Tails</h3><p class="byline">作者：Peter Yang · Claude Fable 5.2 做的 3D 卡丁竞速，6 车手、漂移与道具，3 条赛道大奖赛。</p><div class="actions"><a href="https://turbo-tails.vercel.app/">开始游戏</a><a href="https://www.ai-primer.com/creative/stories/fable-kart-racer">相关报道</a></div></article>
+        <article><p class="tag">第三人称地牢闯关 · 英文</p><h3>Agent of Somebody</h3><p class="byline">作者：Vlad Cealicu · Claude Fable 5.2 做的第三人称地牢闯关，伦敦/巴黎/纽约三关打 Boss。</p><div class="actions"><a href="https://www.anchorterminal.com/games/agent-of-somebody/">开始游戏</a><a href="https://www.anchorterminal.com/blog/how-we-built-agent-of-somebody">作者文章</a></div></article>
+        <article><p class="tag">3D 世界漫游 · 英文</p><h3>Portals</h3><p class="byline">作者：Ethan Mollick · Claude Fable 5.2 做的 450+ 程序化 3D 世界漫游，无目标无胜负的体验型作品。</p><div class="actions"><a href="https://portals-endless-worlds.netlify.app/">开始游戏</a><a href="https://explainx.ai/blog/top-20-things-built-with-claude-fable-5-2-matt-shumer-anthropic-mollick-2026">相关报道</a></div></article>
+        <article><p class="tag">双屏视错觉射击 · 手机遥控</p><h3>借风计划 · 桌面飞机大战</h3><p class="byline">作者：杨老师玩AI · 把真小车或纸飞机摆在屏幕停机坪上穿云射击，支持手机扫码座舱、体感飞行杆与吹气清屏，MIT 开源。</p><div class="actions"><a href="https://shyboy.github.io/tabletop-sky-striker/">开始游戏</a><a href="https://github.com/shyboy/tabletop-sky-striker">原仓库</a></div></article>
+        <article><p class="tag">3D 战舰拼装 · 英文</p><h3>Warship Workshop</h3><p class="byline">作者：Ant Games · Claude Code + Three.js WebGL2 做的 3D 战舰拼装与海战策略，含 289 零件与 30 种船体，支持 Web 与 Android。</p><div class="actions"><a href="https://antgames.ai/play/warship-workshop/">开始游戏</a><a href="https://youtu.be/tVZazpR6cUA">预告片</a></div></article>
+        <article><p class="tag">3D 桥梁物理 · 英文</p><h3>Bridge Stress Test</h3><p class="byline">作者：Ant Games · Claude Code 做的 3D 铁路桥梁结构物理与列车承重益智游戏，含 55 关、关卡编辑器与每日关卡。</p><div class="actions"><a href="https://antgames.ai/play/bridge-stress-test/">开始游戏</a><a href="https://youtu.be/zS5S8DIAf80">预告片</a></div></article>
+        <article><p class="tag">3D 竞技场割草 · 英文</p><h3>Scarecrow Smasher</h3><p class="byline">作者：Ant Games · Claude Code 做的 3D 铁球竞技场动作与割草生存游戏。</p><div class="actions"><a href="https://antgames.ai/play/scarecrow-smasher/">开始游戏</a><a href="https://youtu.be/PKz33HRhq2Q">预告片</a></div></article>
+        <article><p class="tag">太空动作 · Web / Android · 英文</p><h3>Star Against the Dark</h3><p class="byline">作者：Ant Games · Claude Code 做的太空动作游戏，支持浏览器试玩与 Google Play。</p><div class="actions"><a href="https://antgames.ai/play/star-against-the-dark/">开始游戏</a><a href="https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark">Google Play</a><a href="https://youtu.be/MaLIMEL_olI">预告片</a></div></article>
       </div>
-      <p class="note">2026-11-11 新增 12 款（带“新收录”标记），均于当日核验可访问；2026-11-15 新增 Saltline 与《借风计划 · 桌面飞机大战》，当日核验可访问。外部作品只收录链接，不复制代码或素材。同人作品与原游戏厂商无关。AI 参与制作的信息依据创作者公开说明。</p>
+      <p class="note">外部作品只收录链接，不复制代码或素材。同人作品与原游戏厂商无关。AI 参与制作的信息依据创作者公开说明。</p>
     </section>
   </main>
   <footer><div class="wrap">游戏与商标权利归各自权利人。<a href="https://github.com/shyboy/ai-made-games">查看仓库与署名说明</a></div></footer>
